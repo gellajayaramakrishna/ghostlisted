@@ -2,7 +2,7 @@
 
 **Some job postings are already dead. Ghostlisted shows you which ones.**
 
-Live site: LIVE_URL_HERE
+Live site: https://ghostlisted-theta.vercel.app
 Demo video: VIDEO_URL_HERE
 
 Built for Kiroween 2026, **Costume Contest** category.
