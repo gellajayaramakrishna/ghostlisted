@@ -1,0 +1,10 @@
+collect.log
+node_modules
+public/board.json
+public/stats.json
+.next
+*.tsbuildinfo
+server.log
+build.log
+.DS_Store
+.vercel

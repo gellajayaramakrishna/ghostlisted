@@ -1,0 +1,29 @@
+{
+  "jobs": [
+    {
+      "id": 4001,
+      "internal_job_id": 9001,
+      "title": "Senior Engineer",
+      "updated_at": "2025-05-20T10:15:30-04:00",
+      "requisition_id": "REQ-1",
+      "location": { "name": "Remote - US" },
+      "absolute_url": "https://boards.greenhouse.io/acme/jobs/4001",
+      "content": "&lt;p&gt;Build &amp;amp; ship things.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Join our talent pipeline&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 4002,
+      "internal_job_id": null,
+      "title": "Designer",
+      "updated_at": null,
+      "requisition_id": null,
+      "location": null,
+      "absolute_url": "https://boards.greenhouse.io/acme/jobs/4002",
+      "content": ""
+    },
+    {
+      "title": "Job with no id is skipped",
+      "absolute_url": "https://boards.greenhouse.io/acme/jobs/none"
+    }
+  ],
+  "meta": { "total": 3 }
+}

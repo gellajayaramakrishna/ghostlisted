@@ -1,0 +1,22 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Test scoring and collector on save",
+      "description": "Runs the unit and property tests whenever a file in scoring/, collector/ or board/ is saved, so a broken rule shows up straight away.",
+      "trigger": "PostFileSave",
+      "matcher": "^(scoring|collector|board)/.*\\.ts$",
+      "action": { "type": "command", "command": "npx vitest run --reporter=dot" },
+      "timeout": 120,
+      "enabled": true
+    },
+    {
+      "name": "Full check when the agent finishes",
+      "description": "After Kiro finishes a task, type-check the project and run the whole test suite once.",
+      "trigger": "Stop",
+      "action": { "type": "command", "command": "npx tsc --noEmit && npx vitest run --reporter=dot" },
+      "timeout": 180,
+      "enabled": true
+    }
+  ]
+}

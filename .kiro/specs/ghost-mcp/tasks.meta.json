@@ -1,0 +1,108 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Add dependencies `@modelcontextprotocol/sdk` and `zod`, and the npm script `mcp` (`tsx mcp/server.ts`). Run npm install. (1.1, 1.4)": [
+      {
+        "executionId": "5cbcd0da-0a1c-4781-bde2-29cf1b43a038",
+        "chatSessionId": "sess_4ab82ff4-6682-4ed2-b998-bd3d27a15eb6",
+        "timestamp": 1796240302921
+      },
+      {
+        "executionId": "5cbcd0da-0a1c-4781-bde2-29cf1b43a038",
+        "chatSessionId": "sess_4ab82ff4-6682-4ed2-b998-bd3d27a15eb6",
+        "timestamp": 1796240333974
+      }
+    ],
+    "2. Create `mcp/queries.ts` with `normalizeUrl`, `checkJob`, `listHaunted`, `companyReport`, `findLiveJobs`, `renderJob` and `renderResult` as pure functions. (2.1 to 2.7, 3.1)": [
+      {
+        "executionId": "5a0fd93a-3106-44ff-a8f7-fee51884442c",
+        "chatSessionId": "sess_8948d887-bfc3-4c73-a138-a7bacf02638f",
+        "timestamp": 1796240379356
+      },
+      {
+        "executionId": "5a0fd93a-3106-44ff-a8f7-fee51884442c",
+        "chatSessionId": "sess_8948d887-bfc3-4c73-a138-a7bacf02638f",
+        "timestamp": 1796240430464
+      }
+    ],
+    "3. Unit tests in `tests/mcp.queries.test.ts` for every tool, including URL normalization, limit clamping, unknown company, missing input, and the banned-words rule. (2)": [
+      {
+        "executionId": "5b204917-3a79-4d09-ba26-03af0224b76a",
+        "chatSessionId": "sess_acb625c1-c5e0-430b-80df-de60745a9c6a",
+        "timestamp": 1796240522736
+      },
+      {
+        "executionId": "5b204917-3a79-4d09-ba26-03af0224b76a",
+        "chatSessionId": "sess_acb625c1-c5e0-430b-80df-de60745a9c6a",
+        "timestamp": 1796240580113
+      }
+    ],
+    "4. Property tests in `tests/mcp.property.test.ts` for properties 4.1 to 4.6 with 300 runs each, reusing the board arbitraries. (4)": [
+      {
+        "executionId": "dc204660-30ed-456b-9fc0-7adec7187f28",
+        "chatSessionId": "sess_55bc59dd-d453-4c37-b9d6-91ee74145ef0",
+        "timestamp": 1796240624412
+      },
+      {
+        "executionId": "dc204660-30ed-456b-9fc0-7adec7187f28",
+        "chatSessionId": "sess_55bc59dd-d453-4c37-b9d6-91ee74145ef0",
+        "timestamp": 1796240670608
+      }
+    ],
+    "5. Create `mcp/load.ts` that loads board and stats from a folder or an http(s) base URL, and returns an error value instead of throwing. Unit test it with a temp folder. (1.2, 1.3)": [
+      {
+        "executionId": "f43c15f1-0ea7-4c7a-9c71-9a69976fe657",
+        "chatSessionId": "sess_0c92c042-16fd-4d17-825d-8e2fe0ea4961",
+        "timestamp": 1796240735366
+      },
+      {
+        "executionId": "f43c15f1-0ea7-4c7a-9c71-9a69976fe657",
+        "chatSessionId": "sess_0c92c042-16fd-4d17-825d-8e2fe0ea4961",
+        "timestamp": 1796240779298
+      }
+    ],
+    "6. Create `mcp/server.ts` registering the four tools with zod schemas and the stdio transport. (1.1, 2)": [
+      {
+        "executionId": "062cab56-dafa-4ab6-ad7c-16a077c8d318",
+        "chatSessionId": "sess_1af1361d-4a83-48ac-a3cc-5fa19c0732d2",
+        "timestamp": 1796240830780
+      },
+      {
+        "executionId": "062cab56-dafa-4ab6-ad7c-16a077c8d318",
+        "chatSessionId": "sess_1af1361d-4a83-48ac-a3cc-5fa19c0732d2",
+        "timestamp": 1796240884765
+      }
+    ],
+    "7. Smoke test: start the server over stdio against a fixture data folder, list tools, call check_job, and assert the result. (1)": [
+      {
+        "executionId": "ef22dd57-4297-4ac9-838a-10c305cc5150",
+        "chatSessionId": "sess_0e7be662-151b-4fd2-bd1b-2f9286e96c27",
+        "timestamp": 1796240941871
+      },
+      {
+        "executionId": "ef22dd57-4297-4ac9-838a-10c305cc5150",
+        "chatSessionId": "sess_0e7be662-151b-4fd2-bd1b-2f9286e96c27",
+        "timestamp": 1796240985398
+      }
+    ],
+    "8. Add `.kiro/settings/mcp.json` registering the server for this workspace, and add a \"Use it from your AI agent\" section to README.md with a generic MCP client config snippet and two example questions. Do not name any specific AI vendor other than Kiro. (1.5)": [
+      {
+        "executionId": "dca20ef3-3f8b-4b6c-bb60-73db84556fee",
+        "chatSessionId": "sess_344220b8-7728-4adb-a7ec-158ebe5c6906",
+        "timestamp": 1796241048851
+      }
+    ],
+    "9. Run npx tsc --noEmit and npm test, fix code (not tests) until both pass, and report the totals.": [
+      {
+        "executionId": "3e3e515f-9692-4eaa-a897-5efc4bb48690",
+        "chatSessionId": "sess_b457b1d2-f2ba-48ff-8684-5f4f8e2c0799",
+        "timestamp": 1796241185642
+      },
+      {
+        "executionId": "3e3e515f-9692-4eaa-a897-5efc4bb48690",
+        "chatSessionId": "sess_b457b1d2-f2ba-48ff-8684-5f4f8e2c0799",
+        "timestamp": 1796241216452
+      }
+    ]
+  }
+}

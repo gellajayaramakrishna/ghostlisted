@@ -1,0 +1,29 @@
+[
+  {
+    "id": "a1b2c3d4",
+    "text": "Backend Engineer",
+    "categories": { "location": "Berlin", "team": "Platform" },
+    "descriptionPlain": "Build the API.\nJoin our talent community.",
+    "hostedUrl": "https://jobs.lever.co/acme/a1b2c3d4",
+    "createdAt": 1700000000000
+  },
+  {
+    "id": "e5f6a7b8",
+    "text": "Product Designer",
+    "categories": { "team": "Design" },
+    "descriptionPlain": "Design things.",
+    "hostedUrl": "https://jobs.lever.co/acme/e5f6a7b8"
+  },
+  {
+    "id": "c9d0e1f2",
+    "text": "Data Analyst",
+    "categories": {},
+    "descriptionPlain": "Analyze data.",
+    "hostedUrl": "https://jobs.lever.co/acme/c9d0e1f2",
+    "createdAt": null
+  },
+  {
+    "text": "Posting with no id is skipped",
+    "hostedUrl": "https://jobs.lever.co/acme/none"
+  }
+]

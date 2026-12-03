@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ghostlisted": {
+      "command": "npx",
+      "args": ["tsx", "mcp/server.ts"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": ["check_job", "list_haunted", "company_report", "find_live_jobs"]
+    }
+  }
+}
